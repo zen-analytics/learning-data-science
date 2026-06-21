@@ -1,4 +1,5 @@
 # learning-data-science
-A series of note on machine learning while I was learning about it.
+A collection of machine learning notes taken during my studies.
+
 ## References:
-'Introcduction to Machine Learning with Python' by Andreas C. Müller and Sarah Guido.
+'Introduction to Machine Learning with Python' by Andreas C. Müller and Sarah Guido
